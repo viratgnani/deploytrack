@@ -160,9 +160,9 @@ I used the **Code0 VS Code extension** (Copilot provider) while reviewing, debug
 - **Outcome:** Registration, login and every protected route work. The fix is committed ("Fix Mongoose pre-save hook for async middleware").
 
 ### 3. Reviewing the deployment status state machine
-- **How Code0 helped:** I asked Code0 to review the status transitions in `Deployment.js` and `deploymentController.js` for bugs and edge cases. ✏️ *Write one line here on what it actually said.*
-- **What I verified independently:** ✏️ *e.g. "I checked its points against my tests: illegal transitions return 422 and terminal states can't move."*
-- **Outcome:** ✏️ *e.g. "No change needed" or "I changed X".*
+- **How Code0 helped:** I asked Code0 to review the status transitions in `Deployment.js` and `deploymentController.js` for bugs and edge cases.  *Write one line here on what it actually said.*
+- **What I verified independently:** *e.g. "I checked its points against my tests: illegal transitions return 422 and terminal states can't move."*
+- **Outcome:** *e.g. "No change needed" or "I changed X".*
 
 ## License
 
