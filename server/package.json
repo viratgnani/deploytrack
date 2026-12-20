@@ -6,7 +6,7 @@
   "scripts": {
     "start": "node src/server.js",
     "dev": "nodemon src/server.js",
-    "test": "NODE_ENV=test jest --runInBand --forceExit",
+    "test": "cross-env NODE_ENV=test jest --runInBand --forceExit",
     "seed": "node scripts/seed.js",
     "test:unit": "NODE_ENV=test jest tests/unit --forceExit",
     "test:integration": "NODE_ENV=test jest tests/integration --runInBand --forceExit"
@@ -27,6 +27,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "cross-env": "^10.1.0",
     "jest": "^30.5.2",
     "mongodb-memory-server": "^12.0.0",
     "nodemon": "^3.1.14",
